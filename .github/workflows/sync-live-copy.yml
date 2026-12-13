@@ -1,0 +1,29 @@
+name: Sync live 360VGO concept copy
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Copy live site folder into repo root
+        run: |
+          set -euo pipefail
+          git clone --depth 1 https://github.com/foxtrotglobal/foxtrotglobal.github.io.git /tmp/live
+          test -f /tmp/live/360vgo-concept/index.html
+          cp -a /tmp/live/360vgo-concept/. ./
+          rm -f .github/workflows/sync-live-copy.yml
+          git add -A
+          git status --short
+          if git diff --cached --quiet; then echo "Nothing to change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Copy live 360VGO concept site into repo root"
+          git push origin HEAD:main

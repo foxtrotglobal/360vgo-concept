@@ -1,0 +1,26 @@
+/* ParkSpur partner page. Accent: ParkSpur orange on the 360VGO dark theme. */
+:root{--ps:#f26b0f;--ps2:#c94f00;--psbrown:#5a1f0a;--pscream:#fbf1e1}
+.ps-eyebrow{color:var(--ps)!important}.ps-eyebrow:before{background:var(--ps)!important}
+.ps-btn{background:linear-gradient(135deg,#ff8a2a,var(--ps2))!important;box-shadow:0 8px 28px -8px #f26b0faa!important}
+.ps-hero{background:radial-gradient(circle at 82% 10%,#f26b0f40,transparent 52%),radial-gradient(circle at 10% 90%,#2a4bff30,transparent 50%),var(--ink);padding:130px 0 80px}
+.ps-hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.ps-lockup{display:block;width:min(420px,80%);height:auto;margin:0 0 22px}
+.ps-hero h1{font-size:clamp(2.6rem,6vw,4.6rem);margin-bottom:.35em}.ps-hero h1 em{font-style:normal;color:var(--ps)}
+.ps-hero p.lead{font-size:1.18rem;max-width:560px;color:#c8d4ee}
+.ps-phone{width:min(330px,80vw);margin:auto;border-radius:38px;border:2px solid #ffffff33;padding:11px;background:#0a1226;box-shadow:0 30px 70px -22px #f26b0f88}
+.ps-phone video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:27px;background:#000;object-fit:cover}
+.ps-how .ps-ic{background:linear-gradient(135deg,#f26b0f33,#c94f0022)}.ps-how .ps-ic svg,.ps-list svg{stroke:var(--ps)}
+.ps-how .steps .panel b{color:var(--ps2)}
+.ps-rule{margin:40px auto 0;max-width:760px;text-align:center;font:600 clamp(1.15rem,2.4vw,1.5rem)/1.35 "Space Grotesk",Inter,sans-serif;color:var(--psbrown);background:var(--pscream);border:1px solid #f0d9b8;border-left:6px solid var(--ps);border-radius:14px;padding:22px 26px}
+.ps-rule strong{color:var(--ps2)}.ps-rule.small{font-size:1.1rem;text-align:left;margin:26px 0 0;background:#ffffff0d;border-color:#ffffff22;border-left-color:var(--ps);color:#fff}.ps-rule.small strong{color:var(--ps)}
+.ps-cols{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:44px}
+.ps-cols .panel h3{font-size:1.5rem;margin-bottom:16px}
+.ps-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}.ps-list li{display:flex;gap:12px;align-items:flex-start;color:var(--mut)}
+.ps-list svg{flex:none;width:22px;height:22px;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
+.ps-code{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.ps-code-art{margin:0;text-align:center}.ps-code-art img{display:block;width:min(420px,100%);height:auto;margin:auto;border-radius:50%;box-shadow:0 30px 60px -24px #f26b0f66}
+.ps-code-art figcaption{margin-top:12px;color:var(--mut);font-size:.82rem}
+.ps-lot{padding:0;background:linear-gradient(90deg,#070d1cf2 20%,#070d1c99 65%,#070d1c66),url(lot-aerial.webp) center/cover}
+.ps-lot-card{min-height:420px;display:flex;align-items:center}.ps-lot-card>div{max-width:620px;padding:70px 0}.ps-lot-card p{color:#d3def3;font-size:1.1rem}
+.ps-ctabar{background:linear-gradient(135deg,var(--ps2),#8a2f00)}.ps-ctabar .btn{color:#5a1f0a!important}
+@media(max-width:900px){.ps-hero{padding:110px 0 60px}.ps-hero-grid,.ps-cols,.ps-code{grid-template-columns:1fr;gap:34px}.ps-lockup{width:min(340px,80%)}.ps-lot-card{min-height:360px}}
